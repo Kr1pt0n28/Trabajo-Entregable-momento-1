@@ -5,7 +5,7 @@ ventas = []
 
 def registrar_venta():
     producto = input("Nombre del producto: ")
-    precio = int(input("Precio del producto: "))
+    precio = float(input("Precio del producto: "))
     cantidad = int(input("Cantidad vendida: "))
 
     venta = {
